@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="site2.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="div-container container-header">
+            <div class="logo-box">
+                <img onclick="openImg()" class="logo" src="img/logopayk.png" alt="logo">
+                <h3 class="name">Spider-Man</h3>
+            </div>
+            <nav>
+                <ul class="header__list">
+                    <li>
+                        <a href="">
+                            <h2>Главная</h2>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <h2>О герое</h2>
+                    </li>
+                    <li>
+                        <a href="">
+                            <h2>Видео</h2>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <h2>Галерея</h2>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <h2>Контакты</h2>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <input type="search">
+        </div>
+    </header>
+    <main class="main">
+        <section class="hero">
+            <div class="div-container container-hero">
+                <img class="hero-img" src="img/img.png" alt="">
+                <div class="hero-content">
+                    <h3 class="hero-title">Я, Человек-Паук!</h3>
+                    <p>Добро пожаловать на борт! И я здесь, чтобы сделать твой интернет-опыт незабываемым. Не бойся, я
+                        не буду плести паутину в твоём браузере, обещаю!
+                        Хочешь узнать про меня больше?
+                        Жми на кнопку!</p>
+                    <a href="https://ru.wikipedia.org/wiki/Человек-паук" target="_blank"><button>Узнать
+                            больше</button></a>
+                </div>
+            </div>
+        </section>
+        <section class="about">
+            <div class="continer container-about">
+                <h2 class="about__title">О герое</h2>
+                <div class="about__content">
+                    <ul class="about__list">
+                        <h4 class="about__list-name">Мои навыки</h4>
+                        <li class="about__item">
+                            <h5 class="about__name">HTML</h5>
+                            <div class="full">
+                                <div class="fill-html"></div>
+                            </div>
+                        </li>
+                        <li class="about__item">
+                            <h5 class="about__name">CSS</h5>
+                            <div class="full">
+                                <div class="fill-css"></div>
+                            </div>
+                        </li>
+                        <li class="about__item">
+                            <h5 class="about__name">JS</h5>
+                            <div class="full">
+                                <div class="fill-js"></div>
+                            </div>
+                        </li>
+                    </ul>
+                    <img class="about__img" src="img/about.png" alt="">
+                </div>
+            </div>
+        </section>
+        <section class="video">
+            <div class="container container__video">
+                <h2 class="video__title">Видео</h2>
+                <iframe class="video__video" src="https://www.youtube.com/embed/HzhCX-yIfHM?si=1yR6T0N-jpdszWZG"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+        <section class="gallery">
+            <div class="gallery__container container">
+                <h2 class="gallery__title">Галерея</h2>
+                <div class="gallery__group">
+                    <img class="gallery__img" src="img/img1.png" alt="">
+                    <img class="gallery__img" src="img/img2.png" alt="">
+                    <img class="gallery__img" src="img/img3.png" alt="">
+                    <img class="gallery__img" src="img/img4.png" alt="">
+                    <img class="gallery__img" src="img/img5.png" alt="">
+                </div>
+            </div>
+        </section>
+        <img class="hidden-img" src="img/payk.jpg" alt="">
+    </main>
+    <footer class="foot">
+        <div class="container-footer">
+            <div class="footer__info">
+                <h2 class="footer__name">Spider-Man</h2>
+                <p class="footer__text">1 © Все права защищены</p>
+            </div>
+            <ul class="footer__social">
+                <li class="footer__social_item"><img class="footer__img" src="img/vk.png" alt="vk"></li>
+                <li class="footer__social_item"><img class="footer__img" src="img/telegram.png" alt="tg"></li>
+                <li class="footer__social_item"><img class="footer__img" src="img/youtube.png" alt="yt"></li>
+            </ul>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
